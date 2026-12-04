@@ -1,0 +1,21 @@
+# 构建产物
+build/
+app/build/
+*.apk
+*.aab
+
+# Gradle
+.gradle/
+gradle/wrapper/gradle-wrapper.jar
+
+# 本地 SDK 配置
+local.properties
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# 缓存
+.cxx/
+captures/
