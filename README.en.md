@@ -4,6 +4,14 @@
 
 A local video player app built with Kotlin and Jetpack Compose. It supports switching between hardware and software decoding, double-tap seek on the left/right screen halves (5s / 10s configurable), multiple playback speeds, adaptive fullscreen, and MediaStore local video scanning.
 
+## Release Builds
+
+| Version | Notes | APK |
+| --- | --- | --- |
+| [v1.2](https://github.com/weapon111/android-video-player-public/releases/tag/v1.2) | Final Media3 hardware + libVLC software build; ABIs: arm64-v8a, armeabi-v7a; 96,519,063 bytes | `android-video-player-final.apk` |
+| [v1.2-arm64](https://github.com/weapon111/android-video-player-public/releases/tag/v1.2-arm64) | Slim build, arm64-v8a only, 32-bit libVLC removed; 63,324,934 bytes; incompatible with 32-bit devices | `android-video-player-arm64.apk` |
+| [v1.1](https://github.com/weapon111/android-video-player-public/releases/tag/v1.1) | Historical Media3-only hardware build, no libVLC packaged; 20,698,940 bytes | `VideoPlayerApp-debug.apk` |
+
 ## 1. Feature List
 
 | Requirement | Implementation |
@@ -51,8 +59,8 @@ VideoPlayerApp/
 │       │   │   ├── PlayerEngine.kt          # Unified engine interface
 │       │   │   ├── PlaybackState.kt         # Unified playback state
 │       │   │   ├── Media3ExoEngine.kt       # Hardware engine (ExoPlayer + MediaCodec)
-│       │   │   ├── SoftDecoderEngine.kt     # Software engine (libVLC / CPU decoding)
-│       │   │   └── PlayerEngineFactory.kt   # Create engine by decoder type
+│       │   ├── SoftDecoderEngine.kt         # Software engine (libVLC / CPU decoding)
+│       │   └── PlayerEngineFactory.kt       # Create engine by decoder type
 │       │   ├── viewmodel/                   # List / Player / Settings ViewModels
 │       │   ├── ui/
 │       │   │   ├── navigation/             # Routes
