@@ -4,6 +4,14 @@
 
 Kotlin + Jetpack Compose 实现的本地视频播放器 App，支持硬解 / 软解引擎切换、双击左右分区快退快进（5 秒 / 10 秒可设）、多档倍速、自适应全屏、MediaStore 本地视频扫描。
 
+## Release 安装包
+
+| 版本 | 说明 | APK |
+| --- | --- | --- |
+| [v1.2](https://github.com/weapon111/android-video-player-public/releases/tag/v1.2) | Media3 硬解 + libVLC 软解最终版；ABI：arm64-v8a、armeabi-v7a；96,519,063 字节 | `android-video-player-final.apk` |
+| [v1.2-arm64](https://github.com/weapon111/android-video-player-public/releases/tag/v1.2-arm64) | 精简版，仅 arm64-v8a，移除 32 位 libVLC；63,324,934 字节；32 位机型不兼容 | `android-video-player-arm64.apk` |
+| [v1.1](https://github.com/weapon111/android-video-player-public/releases/tag/v1.1) | 历史版，仅 Media3 硬解，未打包 libVLC；20,698,940 字节 | `VideoPlayerApp-debug.apk` |
+
 ## 一、功能清单
 
 | 需求 | 实现位置 |
