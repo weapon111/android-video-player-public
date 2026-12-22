@@ -77,4 +77,7 @@ dependencies {
 
     // 协程
     implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.9.0")
+
+    // 本地单元测试（app/src/test，运行：gradle :app:testDebugUnitTest）
+    testImplementation("junit:junit:4.13.2")
 }
