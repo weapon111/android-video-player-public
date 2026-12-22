@@ -4,6 +4,18 @@
 
 A local video player app built with Kotlin and Jetpack Compose. It supports switching between hardware and software decoding, double-tap seek on the left/right screen halves (5s / 10s configurable), multiple playback speeds, adaptive fullscreen, and MediaStore local video scanning.
 
+## Screenshots (coming soon)
+
+Real app screenshots are still to be added; this section is a placeholder and
+does not use mock images in place of actual device captures. Planned shots:
+
+- Video list screen: local videos with title, duration, resolution / size, thumbnails
+- Player screen: video surface and controls (progress, speed, fullscreen)
+- Settings screen: default decoder, double-tap seek seconds, default speed
+
+See [docs/screenshots/README.md](docs/screenshots/README.md) for the checklist
+and capture notes. Images will live in `docs/screenshots/` and be linked here.
+
 ## Release Builds
 
 | Version | Notes | APK |
